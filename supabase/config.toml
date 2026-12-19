@@ -1,0 +1,7 @@
+project_id = "mofwqdpchtjholrpatps"
+
+[functions.seed-demo]
+verify_jwt = false
+
+[functions.create-staff]
+verify_jwt = true

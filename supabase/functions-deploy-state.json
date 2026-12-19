@@ -1,0 +1,13 @@
+{
+  "projectId": "73760476",
+  "functions": {
+    "seed-demo": {
+      "hasChanged": false,
+      "hash": "c6cb9f4105c9f4ccc8736764b1c34b11b5bc730f278d925b7c9f768e23e934e5"
+    },
+    "create-staff": {
+      "hasChanged": false,
+      "hash": "3816284399df3535cf8605149b7d055f617f0291d0bc10a0b17f57ceae3e7021"
+    }
+  }
+}
